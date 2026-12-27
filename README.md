@@ -12,7 +12,7 @@
 
 This repository contains the analysis and plotting code for the study:
 
-> Haghiri, M., Habibi, S., & Izadi, I. *Linking Recession-Based Karst Development Classes to Hydrogeochemical and Isotopic Signatures in Dolomitic Hard-Rock Aquifers (Alborz, Iran).* Hydrogeology Journal (in review).
+> Haghiri, M., Habibi, S., & Izadi, I. *Linking Recession-Based Karst Development Classes to Hydrogeochemical and Isotopic Signatures in Dolomitic Hard-Rock Aquifers (Alborz, Iran).* Hydrogeology Journal.
 
 Recession analysis is widely used to classify karst development, but whether these hydrodynamic classes correspond to distinct hydrogeochemical and isotopic signatures has rarely been tested. The study examines this link across **11 springs, 4 qanats and 4 wells** in **2,057 km&sup2;** of dolomitic hard-rock formations in the Alborz Range.
 
